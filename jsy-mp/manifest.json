@@ -1,0 +1,42 @@
+{
+  "name": "淘宝宝品质商城",
+  "appid": "__UNI__XXXXXXX",
+  "description": "一站式综合电商平台",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "wx0000000000000000",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.userLocation": {
+        "desc": "获取用户位置信息，用于展示附近提货点"
+      }
+    },
+    "requiredPrivateInfos": ["chooseAddress", "chooseLocation"]
+  },
+  "h5": {
+    "title": "淘宝宝品质商城",
+    "router": {
+      "mode": "hash",
+      "base": "/h5/"
+    }
+  },
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "compilerVersion": 3,
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    }
+  }
+}

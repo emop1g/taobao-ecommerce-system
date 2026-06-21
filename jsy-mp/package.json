@@ -1,0 +1,16 @@
+{
+  "name": "jsy-mp",
+  "version": "1.0.0",
+  "description": "淘宝宝电商系统 - 微信小程序端 (uni-app)",
+  "main": "main.js",
+  "scripts": {
+    "dev:mp-weixin": "cross-env NODE_ENV=development UNI_PLATFORM=mp-weixin vue-cli-service uni-build --watch",
+    "build:mp-weixin": "cross-env NODE_ENV=production UNI_PLATFORM=mp-weixin vue-cli-service uni-build",
+    "dev:h5": "cross-env NODE_ENV=development UNI_PLATFORM=h5 vue-cli-service uni-serve",
+    "build:h5": "cross-env NODE_ENV=production UNI_PLATFORM=h5 vue-cli-service uni-build"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vuex": "^4.1.0"
+  }
+}
